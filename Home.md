@@ -27,4 +27,4 @@ Clone the master then enter the folder. Use "mvn package" to assemble the packag
 ## More:
 Thanks to contributor of JMeter and JGraphX. I will never be here without their great works.
 Documents refer to wiki of this repo. There have a [Using Gate](https://github.com/Carl-Hou/gate/wiki/Using-Gate) currently.
-The document about how does the test and the model works. Detail of tree node, graph vertex and link will come later.
+The document about how does the model works. Detail of tree node, graph vertex and link will come later.
