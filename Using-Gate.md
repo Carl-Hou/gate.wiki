@@ -34,7 +34,7 @@ Connect the “start” and the “debug” by the “success” . Drag the arro
 ![](https://oscimg.oschina.net/oscnet/up-7d0328da368fdc660827d8c0cd322fe895f.png)
 
 key board shortcuts
-> The model editor have keyboard shortcuts “ctrl +a”, “ctrl +c”, “ctrl +v”, “ctrl+x” for edit and “ctr+x”, “ctrl + y” for undo/redo. 
+> The model editor have keyboard shortcuts “ctrl +a”, “ctrl +c”, “ctrl +v”, “ctrl+x” for edit and “ctr+z”, “ctrl + y” for undo/redo. 
 > The keyboard short cuts is not implement on the test tree yet. You can do copy, remove, cut on wit the right click menu .
 
 Drag and drop
