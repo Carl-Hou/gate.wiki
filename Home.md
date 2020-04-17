@@ -4,7 +4,7 @@ I thought that graph based logic represent is more human friendly than code base
 I create an all in one graphical test automation tool to verify this idea. It is named Gate. 
 Gate include all functions required for test automation. All execution logic was represent by a directed vector graph which we called model.
 
-##Implementation:
+## Implementation:
 Gate was implemented by combine JMeter and JGraphX together. It use JGraphX to create a test logic flow and it also use many parts of JMeter.
 It looks and use like JMeter but it is **not just a copy of JMeter**. Gate is for function test.
 
@@ -28,3 +28,4 @@ Clone the master then enter the folder. Use "mvn package" to assemble the packag
 Documents refer to wiki of this repo. There have a [Using Gate](https://github.com/Carl-Hou/gate/wiki/Using-Gate) currently.
 The document about how does the model works. Detail of tree node, graph vertex and link will come later.
 Thanks to contributor of JMeter and JGraphX. 
+**This is not ready for use**
