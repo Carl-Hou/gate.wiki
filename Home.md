@@ -27,5 +27,4 @@ Clone the master then enter the folder. Use "mvn package" to assemble the packag
 ## More:
 Documents refer to wiki of this repo. There have a [Using Gate](https://github.com/Carl-Hou/gate/wiki/Using-Gate) currently.
 The document about how does the model works. Detail of tree node, graph vertex and link will come later.
-Thanks to contributor of JMeter and JGraphX. 
 **This is still in UAT status**
