@@ -42,13 +42,13 @@ Drag and drop
 
 ## Start and stop test
 ### Start test
-Select the test case which just add above.Click the green arrow on the tool bar to run the test. Check the “result” of the tab on the bottom. The results list one the result tree. 
+Select the test case which just add above.Click the green arrow on the tool bar to run the test. Check the “result” of the tab on the bottom. The results list on the result tree. 
 Click the node on the result tree. The result details of the graph element show on the right. 
 Use key board shortcuts "ctrl + r"to start 
 ![](https://oscimg.oschina.net/oscnet/up-5219492ab826c355e53d050d8928c9ff0c3.png)
 
 ### Stop test
-Click the the red “round” button on the tool box to stop the test. Let’s add a sleep to the model to make the stop button enabled.
+Click the the red “rectangle” button on the tool box to stop the test. Let’s add a sleep to the model to make the stop button enabled.
 -   Open the test case which create on above steps.
 -   Add a timer by right click on the model editor add->timer-> constant timer. Modify the sleep time of it. 
 ![](https://oscimg.oschina.net/oscnet/up-14c3f1dae0be0d65d4842c837488964019f.png)
